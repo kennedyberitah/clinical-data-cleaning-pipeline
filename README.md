@@ -33,4 +33,4 @@ The data pipeline processes dirty source layers and isolates the following stand
 * **Encoding Format:** UTF-8-BOM (`utf-8-sig`)
 
 ## Related Public Health Projects
-* **[Malaria Trends Spatiotemporal Pipeline]([https://github.com](https://github.com/kennedyberitah/malaria-trends-kitui-subcounties)** - An automated geospatial epidemiology workflow tracking multi-year malaria incidence dynamics across Kitui County sub-counties using GeoPandas.
+* **[Malaria Trends Spatiotemporal Pipeline](https://github.com/kennedyberitah/malaria-trends-kitui-subcounties)** - An automated geospatial epidemiology workflow tracking multi-year malaria incidence dynamics across Kitui County sub-counties using GeoPandas.
